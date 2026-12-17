@@ -925,6 +925,7 @@ itemmania.net 사이트 내 배너 교체를 요청드립니다.
   const panels = [...document.querySelectorAll('main > section[data-tab]')];
   if (panels.length === 0) return;
 
+  const STORAGE_KEY = 'marketing-handover-active-tab';
   const list = document.createElement('div');
   list.setAttribute('role', 'tablist');
   list.setAttribute('aria-label', '업무 항목');
@@ -951,6 +952,16 @@ itemmania.net 사이트 내 배너 교체를 요청드립니다.
       tab.tabIndex = selected ? 0 : -1;
       panels[position].hidden = !selected;
     });
+    try { localStorage.setItem(STORAGE_KEY, panels[index].id); } catch {}
+  }
+
+  function initialIndex() {
+    const fromHash = panels.findIndex(panel => '#' + panel.id === location.hash);
+    if (fromHash >= 0) return fromHash;
+    let saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch {}
+    const fromStorage = panels.findIndex(panel => panel.id === saved);
+    return fromStorage >= 0 ? fromStorage : 0;
   }
 
   function scrollToPanel(index) {
@@ -1028,7 +1039,7 @@ itemmania.net 사이트 내 배너 교체를 요청드립니다.
   bindCopy('banner-mail-copy', 'banner-mail-example', 'banner-mail-status');
 
   panels[0].before(list);
-  activate(0);
+  activate(initialIndex());
 })();
 </script>
 </body>
