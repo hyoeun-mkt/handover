@@ -246,6 +246,8 @@ main :is(ul, ol).note { padding-inline-start: 2em; }
 code.reference-text { font: inherit; }
 #accounting .sheet-title { width: 1%; white-space: nowrap; }
 .guide-jump { display: inline-block; padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--wash); font-weight: 600; text-decoration: none; }
+.copy-sheet-link { margin-left: 4px; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+.copy-sheet-url { width: 100%; margin-top: 6px; color: var(--ink); font: inherit; }
 #monthly-windows-install { scroll-margin-top: 155px; }
 #monthly-windows-install > summary { cursor: pointer; font-size: 16px; font-weight: 700; color: #204a7b; }
 .monthly-completion-example { width: min(100%, 520px); margin: 7px 0 0; text-align: center; }
@@ -458,19 +460,19 @@ code.reference-text { font: inherit; }
 </section>
 
 <section id="weekly" data-tab="업무 취합·검토">
-<div class="work-card"><h2>1. LWW/TWW 주간보고</h2>
+<div class="work-card"><h2>1. 주간보고</h2>
 <ol>
-<li>파트별 업무 내용 취합 → 전주 시행 결과(LWW)와 금주 실행 계획(TWW) 정리<ul class="step-details"><li>중복 항목을 묶고 실행일·수치·진행 상태 확인</li></ul></li>
-<li>TWW의 <strong>블로그·SNS 운영</strong>에 <strong>└ 블로그·티스토리 포스팅 및 콘텐츠 운영</strong> 포함</li>
-<li>해당 주차 <strong>구글시트 LWW/TWW 내용을 메일로 발송</strong></li>
-<li><strong>팀 통합 주간보고 엑셀</strong>에 해당 주차 내용을 정리한 뒤 <strong>실장님께 메신저로 전달</strong></li>
+<li><strong>낮 12시 작성 여부 확인</strong> · <a href="https://docs.google.com/spreadsheets/d/130mHC0ILy_7n1GZCT3kqcKqCIXuX68FAqELbNPPNT4w/edit?gid=1476813999#gid=1476813999">파트원 주간보고 작성 시트</a>에서 파트원별 작성 완료 여부와 누락 항목 확인</li>
+<li><strong>팀 통합 주간보고 작성</strong> · 파트원 작성이 완료되면 <a href="https://docs.google.com/spreadsheets/d/1Y8h5E9YsH5LEnRoPCQl0d2KdYoXekIf4fAtP29GFAQI/edit?gid=559313469#gid=559313469">팀 통합 주간보고 요약 시트</a>가 있는 구글시트에서 <code>년도_월</code> 시트와 <code>요약</code> 시트에 해당 주차 내용 작성</li>
+<li><strong>실장님께 메신저로 전달</strong> · 주간보고 작성 완료를 알리고 요약 시트 링크를 함께 전달
+<button class="guide-jump copy-sheet-link" id="weekly-summary-copy" type="button">요약 시트 링크 복사</button>
+<span id="weekly-summary-status" role="status"></span>
+<input class="copy-sheet-url" id="weekly-summary-url" type="text" aria-label="복사할 요약 시트 주소" value="https://docs.google.com/spreadsheets/d/1Y8h5E9YsH5LEnRoPCQl0d2KdYoXekIf4fAtP29GFAQI/edit?gid=559313469#gid=559313469" readonly hidden>
+</li>
 </ol>
-<p class="meta">팀 통합 파일 · <code>2026_마케팅기획팀_주간보고_팀 통합_49.0_이효은.xlsx</code></p>
-<p class="meta"><a href="https://docs.google.com/spreadsheets/d/130mHC0ILy_7n1GZCT3kqcKqCIXuX68FAqELbNPPNT4w/edit?gid=1476813999#gid=1476813999">주간보고 통합 시트</a></p>
-<p class="meta">팀 통합 주간보고 이력·작성 양식 · <a href="https://docs.google.com/spreadsheets/d/1Y8h5E9YsH5LEnRoPCQl0d2KdYoXekIf4fAtP29GFAQI/edit">2026 마케팅기획팀 팀 통합 주간보고 구글시트</a></p>
 <figure class="task-flow">
-<figcaption>LWW/TWW 주간보고</figcaption>
-<ol role="list"><li class="step manual">파트별 업무 취합</li><li class="step manual">전주 시행·금주 계획 정리</li><li class="step manual">구글시트 내용 메일 발송</li><li class="step manual">팀 통합 엑셀 정리</li><li class="step manual">실장님께 메신저 전달</li></ol>
+<figcaption>주간보고 진행 순서</figcaption>
+<ol role="list"><li class="step check">낮 12시 작성 완료·누락 확인</li><li class="step manual">년도_월·요약 시트 작성</li><li class="step manual">실장님께 메신저로 완료 안내·요약 링크 전달</li></ol>
 </figure>
 </div><div class="work-card"><h2>2. 기획안·성과보고서 검토</h2>
 <ol>
@@ -898,8 +900,8 @@ itemmania.net 사이트 내 배너 교체를 요청드립니다.
 <table>
 <thead><tr><th scope="col">관련 업무</th><th scope="col">구글시트</th><th scope="col">용도</th></tr></thead>
 <tbody>
-<tr><th scope="row">업무 취합·검토</th><td><a href="https://docs.google.com/spreadsheets/d/130mHC0ILy_7n1GZCT3kqcKqCIXuX68FAqELbNPPNT4w/edit?gid=1476813999#gid=1476813999">주간보고 작성</a></td><td>주간보고 통합본 확인</td></tr>
-<tr><th scope="row">업무 취합·검토</th><td><a href="https://docs.google.com/spreadsheets/d/1Y8h5E9YsH5LEnRoPCQl0d2KdYoXekIf4fAtP29GFAQI/edit">주간보고 통합</a></td><td>LWW/TWW 작성 양식 및 주간보고 이력 확인</td></tr>
+<tr><th scope="row">업무 취합·검토</th><td><a href="https://docs.google.com/spreadsheets/d/130mHC0ILy_7n1GZCT3kqcKqCIXuX68FAqELbNPPNT4w/edit?gid=1476813999#gid=1476813999">파트원 주간보고 작성 시트</a></td><td>파트원별 작성 완료 여부와 누락 항목 확인</td></tr>
+<tr><th scope="row">업무 취합·검토</th><td><a href="https://docs.google.com/spreadsheets/d/1Y8h5E9YsH5LEnRoPCQl0d2KdYoXekIf4fAtP29GFAQI/edit?gid=559313469#gid=559313469">팀 통합 주간보고 요약 시트</a></td><td>년도_월·요약 시트 작성 및 실장님께 요약 링크 전달</td></tr>
 <tr><th scope="row">주간·월간 광고비</th><td><a href="https://docs.google.com/spreadsheets/d/1mMbkh_N1tLXulwgFbi2MtkVBn-B77JsTh1okOC28GsA/edit">주간·월간 검색·매칭·외부광고비</a></td><td>매체별 광고비 기록 및 월간보고서 입력 금액 확인</td></tr>
 <tr><th scope="row">광고선전·판촉비</th><td><a href="https://docs.google.com/spreadsheets/d/1YwZ8zCSX5Rgu58A0WAUTE-WzDLcJzM-uyk6tSqHKHvU/edit">회계원본 입력</a></td><td>회계팀 원본 입력 및 월 처리 실행</td></tr>
 <tr><th scope="row">광고선전·판촉비</th><td><a href="https://docs.google.com/spreadsheets/d/1eyUlIwZa2J0GeR9DDSdoF3mvSivQE6vJVU4DGCtbDIo/edit">업체별_요약</a></td><td>업체별 월 집행액 확인</td></tr>
@@ -1001,12 +1003,15 @@ itemmania.net 사이트 내 배너 교체를 요청드립니다.
 
   function bindCopy(buttonId, fieldId, statusId) {
     const field = document.getElementById(fieldId);
+    const revealOnFailure = field.hidden;
     const status = document.getElementById(statusId);
     document.getElementById(buttonId).addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(field.value);
+        if (revealOnFailure) field.hidden = true;
         status.textContent = '복사 완료';
       } catch {
+        if (revealOnFailure) field.hidden = false;
         field.focus();
         field.select();
         status.textContent = '선택한 내용을 Ctrl+C로 복사';
@@ -1014,6 +1019,7 @@ itemmania.net 사이트 내 배너 교체를 요청드립니다.
     });
   }
 
+  bindCopy('weekly-summary-copy', 'weekly-summary-url', 'weekly-summary-status');
   bindCopy('seo-bookmark-copy', 'seo-bookmark-code', 'seo-bookmark-status');
   bindCopy('banner-mail-copy', 'banner-mail-example', 'banner-mail-status');
 
