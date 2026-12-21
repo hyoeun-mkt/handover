@@ -137,6 +137,10 @@ th, td { text-align: left; vertical-align: top; border: 1px solid var(--line); p
 #ad-landing :is(th, td) { padding: 7px 10px; overflow-wrap: anywhere; }
 th { background: var(--wash); }
 thead th, table caption { color: var(--ink); font-size: var(--text-body); font-weight: 600; }
+.ad-access-table, .ad-access-table thead th { font-size: 13px; }
+.ad-access-table :is(th, td):nth-child(-n+4),
+.ad-access-table td:nth-child(4) a { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+.ad-access-table :is(th, td):nth-child(5) { min-width: 12rem; }
 thead th.column-label-nowrap { white-space: nowrap; min-inline-size: max-content; }
 tbody tr:nth-child(even) { background: #f8fbfe; }
 [role="tablist"] { position: sticky; top: 0; z-index: 10; display: grid; grid-template-columns: repeat(var(--tab-columns, 6), minmax(max-content, 1fr)); gap: 5px; padding: 8px; margin-bottom: 16px; overflow-x: auto; background: #1c304a; border: 1px solid #14263e; border-radius: 10px; }
@@ -310,7 +314,7 @@ code.reference-text { font: inherit; }
 </figure>
 </div><div class="work-card"><h2>2. 광고 관리자 페이지</h2>
 <div class="scroll" role="region" aria-label="매체별 광고 관리자 페이지, 로그인 정보 및 보고서 확인 경로" tabindex="0">
-<table>
+<table class="ad-access-table">
 <thead><tr><th scope="col">광고명</th><th scope="col">아이디</th><th scope="col">비밀번호</th><th scope="col">관리자 페이지</th><th scope="col">광고보고서 확인 경로</th></tr></thead>
 <tbody><tr><th scope="row">구글</th><td><code class="reference-text">cinnicinni1004@gmail.com</code></td><td><code class="reference-text">mania3001!</code></td><td><a href="https://ads.google.com">https://ads.google.com</a></td><td>메인 → 통계 및 보고서 → 보고서 에디터 → 캠페인 실적 → 캠페인 <code class="reference-text">sa_gamename_260629</code></td></tr>
 <tr><th scope="row">아이엠키워드</th><td><code class="reference-text">itemmania</code></td><td><code class="reference-text">aosldk500!</code></td><td><a href="https://keyword.adlake.co.kr">https://keyword.adlake.co.kr</a></td><td>광고주센터 바로가기 → 보고서</td></tr>
