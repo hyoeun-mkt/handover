@@ -189,6 +189,7 @@ tbody tr:nth-child(even) { background: #f8fbfe; }
 
 .task-flow { margin: 12px 0 20px; padding: 11px 13px 13px; border: 1px solid var(--line); border-radius: 10px; background: #f8fbfe; }
 .task-flow figcaption { color: #204a7b; font-size: var(--text-caption); font-weight: 700; margin-bottom: 8px; }
+.task-flow .task-flow-guide { margin: 0 0 8px; font-family: var(--font-body); font-size: var(--text-caption); line-height: 1.5; }
 .task-flow ol { list-style: none; display: flex; gap: 20px; align-items: stretch; margin: 0; padding: 0; }
 .task-flow .step { flex: 1 1 0; min-width: 0; width: auto; position: relative; margin: 0; padding: 8px; font-size: var(--text-caption); text-align: center; overflow-wrap: anywhere; }
 .task-flow li + li::before { content: '→'; position: absolute; left: -18px; top: 50%; transform: translateY(-50%); color: #446b98; font-weight: 700; }
@@ -402,7 +403,19 @@ code.reference-text { font: inherit; }
 </ol>
 <figure class="task-flow"><figcaption>검색 성과·색인 점검</figcaption>
 <ol role="list"><li class="step check">GSC 검색 성과 확인</li><li class="step check">신규·변경 페이지 색인 확인</li><li class="step manual">필요 시 수집 요청 또는 태그·FAQ 수정</li><li class="step check">반영 결과 재확인</li></ol>
-</figure></div>
+</figure>
+<figure class="task-flow">
+<figcaption>다음 브랜드 검색 노출 이력</figcaption>
+<p class="task-flow-guide"><a href="https://www.daum.net/" target="_blank" rel="noopener">다음(daum.net)</a>에서 ‘아이템매니아’를 검색해 공식 사이트 <code class="reference-text">www.itemmania.com</code>의 노출 위치와 순위를 확인</p>
+<ol role="list">
+<li class="step manual"><time datetime="2026-12-01">26.12.01</time> 다음 검색등록 재신청</li>
+<li class="step check"><time datetime="2026-12-03">26.12.03</time> 등록 완료·첫 노출 4위 확인</li>
+<li class="step check"><time datetime="2026-12-28">26.12.28</time> 1페이지 3위 확인<small>4위 → 3위</small></li>
+<li class="step manual">1위 노출 시 실장님께 보고<small>확인일과 검색결과 화면 첨부</small></li>
+<li class="step check"><code class="reference-text">itemmania.net</code> 지속 운영 여부 검토<small>현재 사용 여부와 유입 실적 확인</small></li>
+</ol>
+</figure>
+</div>
 <div class="work-card"><h2>5. 사이트 주요 페이지태그 쉽게 확인하는 방법</h2>
 <figure class="task-flow"><figcaption>최초 등록</figcaption>
 <ol role="list"><li class="step manual">북마크 코드 복사</li><li class="step manual">크롬에서 북마크 추가<small>이름은 ‘태그 한눈에 보기’</small></li><li class="step manual">북마크 수정에서 URL을 복사한 코드로 교체 후 저장</li></ol>
@@ -481,13 +494,24 @@ code.reference-text { font: inherit; }
 <ol role="list"><li class="step check">낮 12시 작성 완료·누락 확인</li><li class="step manual">년도_월·요약 시트 작성</li><li class="step manual">실장님께 메신저로 완료 안내·요약 링크 전달</li></ol>
 </figure>
 </div><div class="work-card"><h2>2. 기획안·성과보고서 검토</h2>
+<h3>기획안·기안서 검토</h3>
 <ol>
-<li>대상·일정·소재·혜택·랜딩·예상 성과의 일치 여부 확인</li>
-<li><strong>로그인 구매전환율 = 구매전환 회원 수 ÷ 로그인 회원 수 × 100</strong><ul class="step-details"><li>구매전환 회원 수와 전환율을 구분하고 비교 기간·집계 기준 확인</li></ul></li>
+<li><strong>문서 구성과 승인 사항</strong> · 광고 기안은 목적 → 광고 내용 → 광고 비용 → 기대효과 순서로 정리. 집행 일정, 담당자 의견, 승인받을 사항이 빠져 있는지 확인하고 중복된 비용 설명은 광고 비용에 모아 정리</li>
+<li><strong>대상과 실제 집행 내용</strong> · 대상 선정 기준과 규모, 노출 지면, 소재·문구, 혜택, 랜딩이 목적과 맞는지 대조. 제작·검토·게시 일정과 기간별 제작·게시 건수를 확인하고, 광고 문구나 버튼을 클릭했을 때 안내한 상품 또는 혜택으로 연결되는지 점검</li>
+<li><strong>비용·계약·정산 조건</strong> · 고정비, 건당 단가, 쿠폰 등 추가 예산, 월·전체 집행 한도, VAT 기준을 구분해 확인. 실적 확정·지급 시점과 증빙을 확인하고 예산이 없으면 ‘소요 예산 없음’으로 기재</li>
+<li><strong>제휴 운영과 실적 인정 기준</strong> · 업체와 협의한 등록·거래 절차, 담당 주체, 실적 연결 기준과 제외 조건을 ‘광고 내용 → 협의 내용’에 기재. 예를 들어 유튜버 제휴 광고는 등록·재등록 시 실적 귀속과 중복 등록·취소·환불 건의 제외 기준을 확인</li>
+<li><strong>예상 성과와 산정 근거</strong> · 목적에 맞는 지표, 목표 수치, 참고한 기존 실적과 계산 근거를 확인하고 비용·투입 시간 대비 실행 가능성을 검토. SNS 콘텐츠는 제작·게시 건수, 도달·조회수, 저장·공유 등 콘텐츠 목적에 맞는 지표로 확인</li>
+</ol>
+<h3>성과보고서 검토</h3>
+<ol>
+<li><strong>집계 범위와 수치 대조</strong> · 원본 데이터와 보고서의 집계 기간, 대상, 포함·제외 기준을 맞추고 표와 본문의 수치 및 합계를 대조. 마감 전 수치와 마감 수치를 비교할 때는 같은 일수로 비교하거나 집계 기준일을 명시</li>
+<li><strong>지표명·산식 확인</strong> · 인원, 건수, 금액, 비율을 구분하고 분자·분모, 단위, 반올림 기준을 확인<ul class="step-details"><li><strong>로그인 구매전환율 = 구매전환 회원 수 ÷ 로그인 회원 수 × 100</strong> · 두 회원 수가 같은 기간과 대상 기준으로 집계되었는지 확인</li></ul></li>
+<li><strong>비용과 성과 해석</strong> · 광고비와 유입·가입·로그인·거래금액 등 목적에 맞는 지표를 비교. 거래금액과 수수료 수익을 구분해 회수 가능성을 판단하고, 증감 원인이 확인된 사실인지 추가 확인이 필요한 추정인지 구분</li>
+<li><strong>결론과 후속 조치</strong> · 결과를 다음 회차나 집행에 어떻게 반영할지 확인. 보완이 필요한 경우 대상 항목, 수정할 내용, 확인할 자료를 구체적으로 회신하고 수정본에서 반영 여부를 확인</li>
 </ol>
 <figure class="task-flow">
 <figcaption>기획안·성과보고서 검토</figcaption>
-<ol role="list"><li class="step check">대상·일정·소재·혜택 확인</li><li class="step check">랜딩·예상 성과 대조</li><li class="step check">인원·전환율·집계 기준 점검</li></ol>
+<ol role="list"><li class="step check">목적·대상·실행 내용 확인</li><li class="step check">비용·조건 또는 원본 수치 대조</li><li class="step check">기대효과·성과 해석 확인</li><li class="step manual">필요 시 보완 회신·수정본 확인</li></ol>
 </figure>
 </div><div class="work-card"><h2>3. 분기 업무보고</h2>
 <ul>
